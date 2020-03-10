@@ -1,0 +1,1 @@
+https://github.com/vuetifyjs/vuetify/issues/10797
